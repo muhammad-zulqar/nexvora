@@ -10,7 +10,7 @@ type WebsiteRating = {
   created_at: string;
 };
 
-const API_URL = "http://localhost:5000/api/ratings";
+const API_URL = "https://nexvora-h2qo.onrender.com/api/ratings";
 
 const emptyForm = {
   name: "",

@@ -85,7 +85,7 @@ const Order: React.FC = () => {
       data.append("description", formData.description.trim());
       if (file) data.append("file", file);
 
-      await axios.post("http://localhost:5000/api/orders", data, {
+      await axios.post("https://nexvora-h2qo.onrender.com/api/orders", data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 

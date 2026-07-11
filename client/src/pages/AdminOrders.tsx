@@ -38,7 +38,7 @@ const AdminOrders: React.FC = () => {
 
   const fetchOrders = async () => {
     try {
-      const response = await axios.get("http://localhost:5000/api/orders");
+      const response = await axios.get("https://nexvora-h2qo.onrender.com/api/orders");
       setOrders(response.data);
     } catch (err) {
       console.error("Error fetching orders:", err);
@@ -49,7 +49,7 @@ const AdminOrders: React.FC = () => {
 
   const fetchStats = async () => {
     try {
-      const response = await axios.get("http://localhost:5000/api/orders/stats/all");
+      const response = await axios.get("https://nexvora-h2qo.onrender.com/api/orders/stats/all");
       setStats(response.data);
     } catch (err) {
       console.error("Error fetching stats:", err);
@@ -59,7 +59,7 @@ const AdminOrders: React.FC = () => {
   const handleDelete = async (orderId: string) => {
     if (window.confirm("Are you sure?")) {
       try {
-        await axios.delete(`http://localhost:5000/api/orders/${orderId}`);
+        await axios.delete(`https://nexvora-h2qo.onrender.com/api/orders/${orderId}`);
         setOrders(orders.filter((o) => o.order_id !== orderId));
       } catch (err) {
         console.error("Error deleting order:", err);
@@ -75,7 +75,7 @@ const AdminOrders: React.FC = () => {
 
   const handleSaveEdit = async (orderId: string) => {
     try {
-      await axios.put(`http://localhost:5000/api/orders/${orderId}`, {
+      await axios.put(`https://nexvora-h2qo.onrender.com/api/orders/${orderId}`, {
         status: editStatus,
         notes: editNotes,
       });
@@ -255,7 +255,7 @@ const AdminOrders: React.FC = () => {
                             {order.file_url && (
                               <p>
                                 <a
-                                  href={`http://localhost:5000/uploads/${order.file_url}`}
+                                  href={`https://nexvora-h2qo.onrender.com/uploads/${order.file_url}`}
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   className="text-primary"

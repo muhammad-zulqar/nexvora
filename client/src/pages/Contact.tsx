@@ -55,7 +55,7 @@ const Contact = () => {
     try {
 
       await axios.post(
-        "http://localhost:5000/api/booking",
+        "https://nexvora-h2qo.onrender.com/api/booking",
         {
           name: name.trim(),
           email: email.trim(),

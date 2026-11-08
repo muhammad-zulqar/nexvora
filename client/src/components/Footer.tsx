@@ -19,8 +19,9 @@ const services = [
 
 const socialLinks = [
   { href: "https://wa.me/919330354454", label: "WhatsApp" },
-  { href: "https://www.instagram.com/nexvoratechnology", label: "Instagram" },
-  { href: "https://www.linkedin.com/company/nexvora-technology", label: "LinkedIn" },
+  { href: "https://www.instagram.com/nexv.oratech/", label: "Instagram" },
+  {href: "https://www.facebook.com/profile.php?id=61591084059021", label: "Facebook"},
+  { href: "https://www.linkedin.com/in/nexvora-technology-6b105444a/", label: "LinkedIn" },
   {href: "https://muhammad-zulqar.github.io/my-portfolio/", label: "owner's Portfolio"},
 ];
 

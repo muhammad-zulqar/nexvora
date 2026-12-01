@@ -22,7 +22,7 @@ const socialLinks = [
   { href: "https://www.instagram.com/nexv.oratech/", label: "Instagram" },
   {href: "https://www.facebook.com/profile.php?id=61591084059021", label: "Facebook"},
   { href: "https://www.linkedin.com/in/nexvora-technology-6b105444a/", label: "LinkedIn" },
-  {href: "https://muhammad-zulqar.github.io/my-portfolio/", label: "owner's Portfolio"},
+  {href: "https://muhammad-zulqar.github.io/my-portfolio/", label: "MD Zulqarnain Khan - owner of agency "},
 ];
 
 const Footer = () => {
@@ -113,7 +113,7 @@ const Footer = () => {
 
         <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row gap-3 md:items-center md:justify-between text-sm text-gray-500">
           <p>
-            © 2026 NexVora Technology. All rights reserved.
+            © 2026-2040 NexVora Technology. All rights reserved.
           </p>
 
           <p>
